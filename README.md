@@ -87,29 +87,7 @@ Total_Economy_Seats = SUM(Seats[Economy_Seats])
 
 Flight_Percentage_By_Region = 
 DIVIDE([Total_Flights], CALCULATE([Total_Flights], ALL(Flights[Region]))) * 100
-```
 
----
-
-## 🧭 Project Folder Structure
-```
-📁 British-Airways-PowerBI-Dashboard
-│
-├── 📂 Data
-│   ├── british_airways_schedule.csv<img width="1366" height="768" alt="Visual image" src="https://github.com/user-attachments/assets/ea16f7fa-2147-47be-9b6c-070bd61e762b" />
-<img width="1366" height="768" alt="Visual image" src="https://github.com/user-attachments/assets/bccef7ff-7b1d-4d5e-869e-51d22c301a8a" />
-
-│
-├── 📂 Reports
-│   └── British_Airways_Summer_Trip_Info.pbix
-│
-├── 📂 Screenshots
-│   └── dashboard_overview.png
-│
-└── 📄 README.md
-```
-
----
 
 ## 💡 Challenges Faced
 - Merging multiple datasets with varying data types  
